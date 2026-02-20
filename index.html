@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ABL Bio</title>
+
+    <!-- 구글 폰트 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- 폰트어썸 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- normalize -->
+    <link
+      rel="stylesheet"
+      href="https://necolas.github.io/normalize.css/8.0.1/normalize.css"
+    />
+    <!-- 파비콘 -->
+    <link rel="icon" href="./img/favicon.ico" />
+    <!-- css -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="mobile_menu">
+        <div class="menu_con">
+          <p>
+            <a href="#"><img src="./img/mobile_logo.png" alt="모바일로고" /></a>
+          </p>
+          <ul>
+            <li onclick="addmobActive(0)">
+              <a href="#">기업소개</a>
+              <ul>
+                <li><a href="#">- 에이비엘바이오 소개</a></li>
+                <li><a href="#">- 연혁</a></li>
+                <li><a href="#">- 기업 아이덴터티</a></li>
+                <li><a href="#">- 리더십</a></li>
+                <li><a href="#">- 찾아오시는 길</a></li>
+                <li><a href="#">- 윤리경영</a></li>
+                <li><a href="#">- 사이버 신문고</a></li>
+              </ul>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li onclick="addmobActive(1)">
+              <a href="#">플랫폼과 전략</a>
+              <ul>
+                <li><a href="#">- 플랫폼</a></li>
+                <li><a href="#">- 면역항암치료 전략</a></li>
+                <li><a href="#">- 퇴행성 뇌질환 전략</a></li>
+                <li><a href="#">- ADC 전략</a></li>
+                <li><a href="#">- 논문 &학회발표</a></li>
+              </ul>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li onclick="addmobActive(2)">
+              <a href="#">파이프라인</a>
+              <ul>
+                <li><a href="#">- 개요</a></li>
+                <li><a href="#">- ABL301</a></li>
+                <li><a href="#">- ABL503</a></li>
+                <li><a href="#">- ABL111</a></li>
+                <li><a href="#">- ABL102</a></li>
+                <li><a href="#">- ABL103</a></li>
+                <li><a href="#">- ABL104</a></li>
+                <li><a href="#">- ABL105</a></li>
+                <li><a href="#">- ABL501</a></li>
+              </ul>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li onclick="addmobActive(3)">
+              <a href="#">Investors & Media</a>
+              <ul>
+                <li><a href="#">- 공시정보</a></li>
+                <li><a href="#">- 주가정보</a></li>
+                <li><a href="#">- 재무정보</a></li>
+                <li><a href="#">- 공지사항</a></li>
+                <li><a href="#">- 보도자료</a></li>
+                <li><a href="#">- 자료실</a></li>
+              </ul>
+              <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li>
+              <a href="#">인재채용</a> <i class="fa-solid fa-chevron-right"></i>
+            </li>
+          </ul>
+        </div>
+        <div class="close_btn" onclick="removeVisble()">
+          <i class="fa-solid fa-x"></i>
+        </div>
+        <div class="empty" onclick="removeVisble()"></div>
+      </div>
+      <div>
+        <nav>
+          <div class="hambtn" onclick="addVisible()">
+            <div class="hambar hamtop"></div>
+            <div class="hambar hamcenter"></div>
+            <div class="hambar hambot"></div>
+          </div>
+          <a href="#"><img src="./img/logo.webp" alt="로고" /></a>
+          <ul class="mainmenu">
+            <li>
+              <a href="#">기업소개</a>
+              <div class="submenu">
+                <ul>
+                  <li><a href="#">에이비엘바이오 소개</a></li>
+                  <li><a href="#">연혁</a></li>
+                  <li><a href="#">기업 아이덴터티</a></li>
+                  <li><a href="#">리더십</a></li>
+                  <li><a href="#">찾아오시는 길</a></li>
+                  <li><a href="#">윤리경영</a></li>
+                  <li><a href="#">신문고</a></li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <a href="#">플랫폼과 전략</a>
+              <div class="submenu">
+                <ul>
+                  <li><a href="#">플랫폼</a></li>
+                  <li><a href="#">면역향암치료 전략</a></li>
+                  <li><a href="#">퇴행성 뇌질환 전략</a></li>
+                  <li><a href="#">ADC 전략</a></li>
+                  <li><a href="#">논문 & 학회발표</a></li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <a href="#">파이프라인</a>
+              <div class="submenu">
+                <ul>
+                  <li><a href="#">개요</a></li>
+                  <li><a href="#">ABL301</a></li>
+                  <li><a href="#">ABL503</a></li>
+                  <li><a href="#">ABL111</a></li>
+                  <li><a href="#">ABL102</a></li>
+                  <li><a href="#">ABL103</a></li>
+                  <li><a href="#">ABL104</a></li>
+                  <li><a href="#">ABL105</a></li>
+                  <li><a href="#">ABL501</a></li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <a href="#">Investors & Media</a>
+              <div class="submenu">
+                <ul>
+                  <li><a href="#">공시정보</a></li>
+                  <li><a href="#">주가정보</a></li>
+                  <li><a href="#">재무정보</a></li>
+                  <li><a href="#">공지사항</a></li>
+                  <li><a href="#">보도자료</a></li>
+                  <li><a href="#">자료실</a></li>
+                </ul>
+              </div>
+            </li>
+            <li><a href="#">인재채용</a></li>
+            <li>
+              <label class="active" onclick="addActivelangbtn(0)"
+                ><a href="#">KOR</a></label
+              >
+              <label onclick="addActivelangbtn(1)"><a href="#">ENG</a></label>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="sec1">
+        <div class="video_container active">
+          <div class="video_box">
+            <video muted autoplay>
+              <source src="./video/slide01.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video_text">
+            <h2 class="title">
+              Medicine for
+              <br />
+              <span>A better Life</span>
+            </h2>
+            <p class="para">
+              에이비엘바이오는 면역항암치료와
+              <br class="mobile" />
+              퇴행성 뇌질환용 치료약물 개발에
+              <br />
+              선도적 역활을 하고 있는 바이오텍 연구 기업입니다.
+              <br />
+              우리의 핵심가치는 삶의 향상, 협력, 혁신
+              <br class="mobile" />
+              그리고 신규 치료입니다.
+            </p>
+          </div>
+        </div>
+        <div class="video_container">
+          <div class="video_box">
+            <video muted autoplay>
+              <source src="./video/slide02.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video_text">
+            <h2 class="title">
+              Who We Are
+              <br />
+              <span>Our vision</span>
+            </h2>
+            <p class="para">
+              혁신적인 플랫폼과 파이프라인을 구축하여
+              <br />
+              경쟁력 있는 글로벌 신약 전문기업이 되겠습니다.
+            </p>
+          </div>
+        </div>
+        <div class="video_container">
+          <div class="video_box">
+            <video muted autoplay>
+              <source src="./video/slide03.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="video_text">
+            <h2 class="title">
+              Core
+              <br />
+              <span>Platform</span>
+            </h2>
+            <p class="para">
+              에이비엘바이오는 난치 질환들을 치료하기 위한
+              <br />
+              다양한 플랫폼 기술을 보유하고 있습니다.
+            </p>
+          </div>
+        </div>
+        <div class="video_btn_container">
+          <div class="video_btn" onclick="addvideo(0)">
+            <hr />
+            <p>A Better Life</p>
+          </div>
+          <div class="video_btn" onclick="addvideo(1)">
+            <hr />
+            <p>Our vision</p>
+          </div>
+          <div class="video_btn" onclick="addvideo(2)">
+            <hr />
+            <p>Platform</p>
+          </div>
+        </div>
+        <div class="board_container">
+          <div class="btn_box" onclick="addHide()">
+            <span><i class="fa-solid fa-angle-down"></i> Hide</span>
+            <span><i class="fa-solid fa-angle-up"></i> Show</span>
+          </div>
+          <div class="board_box">
+            <div class="board_item1">
+              <h3>ABLBIO <strong>Media</strong></h3>
+              <p><a href="#">에이비엘바이오, 릴리와 지분 투자 계약 체결 </a></p>
+              <p>
+                <a href="#">에이비엘바이오, 온ㆍ오프라인 기업간담회 개최</a>
+              </p>
+              <p>
+                <a href="#"
+                  >에이비엘바이오, 릴리와 그랩바디 플랫폼 기술이전 및 공동
+                  연구개발 계약 체결</a
+                >
+              </p>
+              <a href="#"><i class="fa-solid fa-plus"></i></a>
+            </div>
+            <div class="board_item2">
+              <h3>플랫폼과 전략</h3>
+              <p>
+                에이비엘 바이오는 난치 질환들을 치료하기 위한 다양한 플랫폼
+                기술을 보유하고 있으며 늘 환자를 우선하는 기업이 되려고 합니다.
+              </p>
+              <a href="#">더보기<i class="fa-solid fa-angle-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="pipeline" id="sec2">
+        <h2>Pipeline</h2>
+        <p>
+          에이비엘바이오는 국내 이중항체 플랫폼 기반 기업 중 최초로 임상을
+          진행중입니다.
+        </p>
+        <div class="container">
+          <div class="left">
+            <ul>
+              <li onclick="addActive(0)" class="active">
+                <span>퇴해성뇌질환 치료제</span>
+                <hr />
+              </li>
+              <li onclick="addActive(1)">
+                <span>면역항암치료제</span>
+                <hr />
+              </li>
+              <li onclick="addActive(2)">
+                <span>항체약물접합체</span>
+                <hr />
+              </li>
+            </ul>
+            <a href="#">View More<i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="right">
+            <div class="rightline"></div>
+            <div class="slide active">
+              <div>
+                <h3>
+                  퇴행성뇌질환 치료제
+                  <img src="./img/right_img1.png" alt="이미지1" />
+                </h3>
+                <h4>
+                  뇌혈관장벽(BBB) 통과기능을 극대화한
+                  <br class="mobile" />
+                  이중항체 플랫폼
+                </h4>
+                <p>
+                  IGF1R을 BBB 셔틀 타겟으로 삼아 항체의 뇌 전달율을 높이고,
+                  안전성과 반감기를 향상시킨 플랫폼을 활용해 다양한 퇴행성
+                  뇌질환 치료제를 개발합니다.
+                </p>
+              </div>
+            </div>
+            <div class="slide">
+              <div>
+                <img src="./img/right_img2.png" alt="이미지2" />
+                <h3>면역항암치료제</h3>
+                <h4>
+                  PD-(L)1 면역치료제의 단점을 보완하기 위해
+                  <br class="mobile" />
+                  개발된 이중항체 중심 항암제
+                </h4>
+                <p>
+                  4-1BB 기반 치료제의 독성을 최소화하고, 면역항암치료제의 낮은
+                  반응률을 높이고 내성을 보이는 환자를 치료하기 위한 이중항체
+                  중심 면역항암제입니다.
+                </p>
+              </div>
+            </div>
+            <div class="slide">
+              <div>
+                <img src="./img/right_img3.png" alt="이미지3" />
+                <h3>항체약물접합체</h3>
+                <h4>
+                  보다 향상된 치료지수 (therapeutic index)를 가진
+                  <br class="mobile" />
+                  ADC 개발
+                </h4>
+                <p>
+                  체내에서 보다 안정적인 약물동태 (pharmacokinetics) 성능을 가진
+                  ADC를 개발함으로써 희귀혈액암 치료제 개발에 도전합니다.
+                </p>
+              </div>
+            </div>
+            <div class="righttext">PIPELINE</div>
+          </div>
+        </div>
+      </section>
+      <section class="history" id="sec3">
+        <h2>ablbio History</h2>
+        <p>에이비엘바이오가 걸어온 발자취를 소개합니다.</p>
+        <div class="container">
+          <ul class="history_btn">
+            <li onclick="addActiveclass(0)" class="active">
+              <span>2025</span>
+              <hr />
+            </li>
+            <li onclick="addActiveclass(1)">
+              <span>2024</span>
+              <hr />
+            </li>
+          </ul>
+          <div class="history_box_wrap">
+            <div class="history_box active">
+              <div><img src="./img/02_01.jpg" alt="히스토리이미지1" /></div>
+              <div>
+                <ul>
+                  <li>
+                    <span>11</span>
+                    <p>릴리와 지분투자 계약 체결</p>
+                  </li>
+                  <li>
+                    <span>11</span>
+                    <p>릴리와 기술이전 계약 체결</p>
+                  </li>
+                  <li>
+                    <span>07</span>
+                    <p>ABL111 논문 국제학술지 등재(CCR)</p>
+                  </li>
+                  <li>
+                    <span>04</span>
+                    <p>GSK와 기술이전 계약 체결</p>
+                  </li>
+                  <li>
+                    <span>03</span>
+                    <p>ABL112 논문 국제학술지 등재(JITC)</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="history_box">
+              <div><img src="./img/02_02.jpg" alt="히스토리이미지1" /></div>
+              <div>
+                <ul>
+                  <li>
+                    <span>12</span>
+                    <p>혁신형 제약기업 재인증</p>
+                  </li>
+                  <li>
+                    <span>11</span>
+                    <p>2024년 한국혁신학회 혁신대상</p>
+                  </li>
+                  <li>
+                    <span>08</span>
+                    <p>가장 유망한 바이오의약품 파이프라인상(IMAPAC)</p>
+                  </li>
+                  <li>
+                    <span>07</span>
+                    <p>제3자 배정 유상증자(1400억)</p>
+                  </li>
+                  <li>
+                    <span>05</span>
+                    <p>ABL503 논문 국제학술지 등재(CCR)</p>
+                  </li>
+                  <li>
+                    <span>04</span>
+                    <p>IR52 장영실상 기술혁신상(과학기술정보통신부장관)</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p>
+          <a href="#">View More <i class="fa-solid fa-arrow-right"></i></a>
+        </p>
+      </section>
+      <aside>
+        <ul>
+          <li onclick="addActiveaside(0)" class="active">
+            <a href="#sec1">Home</a>
+          </li>
+          <li onclick="addActiveaside(1)"><a href="#sec2">Pipeline</a></li>
+          <li onclick="addActiveaside(2)"><a href="#sec3">연혁</a></li>
+        </ul>
+      </aside>
+    </main>
+    <footer>
+      <div class="container">
+        <h2><img src="img/logo.webp" alt="풋로고" /></h2>
+        <p>서울시 강남구 봉은사로 456, 에이비엘바이오 TEL : 02-3456-7300</p>
+        <p>Copyrights © 2020 ABL bio. All Rights reserved.</p>
+      </div>
+    </footer>
+    <div class="popup_base"></div>
+    <div class="popup">
+      <div class="popup_con">
+        <div class="close_btn" onclick="addHidden()">
+          <i class="fa-solid fa-x"></i>
+        </div>
+        <div class="popup_imgcon">
+          <img src="./img/popupimg.jpg" alt="팝업이미지" />
+          <p><i class="fa-solid fa-circle"></i></p>
+        </div>
+      </div>
+    </div>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
